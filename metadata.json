@@ -1,0 +1,6 @@
+{
+  "name": "AI Call Assistant",
+  "description": "Gibrid SIP/PSTN telefoniya, on-device TTS/ASR modellari va Telegram boshqaruvi asosida kiruvchi qo'ng'iroqlarga avtomatik javob beruvchi AI Call Center tizimi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
